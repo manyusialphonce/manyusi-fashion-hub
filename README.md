@@ -3,39 +3,6 @@ A modern e-commerce platform for Manyusi Fashion Hub built with React, Spring Bo
 
 
 
-manyusi-fashion-hub/
-│
-├── frontend/              # React application
-│   ├── public/
-│   ├── src/
-│   ├── package.json
-│   └── README.md
-│
-├── backend/               # Spring Boot application
-│   ├── src/
-│   ├── pom.xml
-│   ├── application.properties
-│   └── README.md
-│
-├── database/
-│   ├── schema.sql
-│   ├── seed.sql
-│   └── README.md
-│
-├── docs/
-│   ├── ERD.png
-│   ├── API_Documentation.md
-│   └── System_Architecture.md
-│
-├── screenshots/
-│
-├── .gitignore
-├── LICENSE
-└── README.md
-
-
-
-
 
 
 # Manyusi Fashion Hub
